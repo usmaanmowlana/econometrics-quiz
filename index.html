@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Econometrics MCQ Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- LOADING OVERLAY                                              -->
+  <!-- ============================================================ -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loader-card">
+      <div class="spinner"></div>
+      <p>Loading questions&hellip;</p>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- CONFIRMATION MODAL                                           -->
+  <!-- ============================================================ -->
+  <div id="confirm-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title">Submit Test?</h3>
+      <p id="modal-body">Are you sure you want to submit your answers?</p>
+      <div class="modal-actions">
+        <button id="modal-cancel-btn" class="btn btn-ghost">Cancel</button>
+        <button id="modal-confirm-btn" class="btn btn-danger">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- SCREEN 1 — WELCOME                                           -->
+  <!-- ============================================================ -->
+  <div id="welcome-screen" class="screen">
+    <div class="welcome-card card">
+
+      <div class="welcome-badge">MCQ Assessment</div>
+      <h1 class="welcome-title">Econometrics</h1>
+      <p class="welcome-subtitle">Test your knowledge across 50 questions</p>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <span class="info-label">25 Questions</span>
+        </div>
+        <div class="info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span class="info-label">15 Minutes</span>
+        </div>
+        <div class="info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span class="info-label">Graded</span>
+        </div>
+      </div>
+
+      <div class="rules-box">
+        <h3 class="rules-title">Before You Begin</h3>
+        <ul class="rules-list">
+          <li>Questions and answer options are shuffled randomly each attempt.</li>
+          <li>You cannot return to a previous question once you click Next.</li>
+          <li>The test auto-submits when the timer reaches zero.</li>
+          <li>Your progress is saved if you accidentally refresh the page.</li>
+        </ul>
+      </div>
+
+      <button id="start-btn" class="btn btn-primary btn-full">Start Test</button>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- SCREEN 2 — QUIZ                                              -->
+  <!-- ============================================================ -->
+  <div id="quiz-screen" class="screen hidden">
+    <div class="quiz-layout">
+
+      <!-- Header bar -->
+      <header class="quiz-header">
+        <div class="header-left">
+          <span id="question-counter" class="question-counter">Question 1 of 50</span>
+        </div>
+        <div id="timer" class="timer" role="timer" aria-live="assertive">
+          <svg class="timer-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span id="timer-display">25:00</span>
+        </div>
+      </header>
+
+      <!-- Progress bar -->
+      <div class="progress-bar-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <!-- Question card -->
+      <main class="question-card card">
+        <span id="question-number" class="question-number-badge"></span>
+        <p id="question-text" class="question-text"></p>
+        <div id="options-container" class="options-container" role="radiogroup" aria-label="Answer options"></div>
+      </main>
+
+      <!-- Footer actions -->
+      <footer class="quiz-footer">
+        <button id="early-submit-btn" class="btn btn-ghost">Submit Early</button>
+        <button id="next-btn" class="btn btn-primary" disabled>Next Question</button>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- SCREEN 3 — RESULTS                                           -->
+  <!-- ============================================================ -->
+  <div id="results-screen" class="screen hidden">
+    <div class="results-layout">
+
+      <div class="results-header card">
+        <!-- SVG score ring -->
+        <div class="score-ring-wrap">
+          <svg class="score-ring" viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="score-ring-bg" cx="60" cy="60" r="50" />
+            <circle id="score-ring-fill" class="score-ring-fill" cx="60" cy="60" r="50"
+              stroke-dasharray="314"
+              stroke-dashoffset="314" />
+          </svg>
+          <div class="score-ring-text">
+            <span id="score-fraction" class="score-fraction"></span>
+            <span id="score-pct" class="score-pct"></span>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <h2 id="result-grade" class="result-grade"></h2>
+          <p id="result-message" class="result-message"></p>
+          <div class="result-stats">
+            <div class="stat">
+              <span id="stat-correct" class="stat-value correct-color"></span>
+              <span class="stat-label">Correct</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span id="stat-wrong" class="stat-value wrong-color"></span>
+              <span class="stat-label">Incorrect</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span id="stat-skipped" class="stat-value skipped-color"></span>
+              <span class="stat-label">Skipped</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-section">
+        <h3 class="review-title">Answer Review</h3>
+        <div id="review-container" class="review-container"></div>
+      </div>
+
+      <button id="restart-btn" class="btn btn-primary btn-full">Retake Test</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

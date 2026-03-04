@@ -1,0 +1,604 @@
+{
+  "questionBank": [
+    {
+      "id": 1,
+      "question": "What three disciplines combine to form the subject of Econometrics?",
+      "options": {
+        "A": "Economics, Physics, and Statistics",
+        "B": "Economics, Mathematics, and Statistics",
+        "C": "Finance, Mathematics, and Statistics",
+        "D": "Accounting, Economics, and Statistics"
+      },
+      "correctAnswer": "B",
+      "explanation": "Econometrics is developed using economics, mathematics, and statistics."
+    },
+    {
+      "id": 2,
+      "question": "Which branch of econometrics applies theoretical models to specific fields of business?",
+      "options": {
+        "A": "Theoretical econometrics",
+        "B": "Financial econometrics",
+        "C": "Applied econometrics",
+        "D": "Macro-econometrics"
+      },
+      "correctAnswer": "C",
+      "explanation": "Models which are constructed in theoretical econometrics are applied in a Specific field of the business. That is called applied econometrics."
+    },
+    {
+      "id": 3,
+      "question": "In econometric notation, what letter is typically used to represent cross-sectional data?",
+      "options": {
+        "A": "t",
+        "B": "n",
+        "C": "x",
+        "D": "i"
+      },
+      "correctAnswer": "D",
+      "explanation": "i is used to represent cross sectional data."
+    },
+    {
+      "id": 4,
+      "question": "What type of data involves information provided over time for a single entity?",
+      "options": {
+        "A": "Cross-sectional data",
+        "B": "Panel data",
+        "C": "Time series data",
+        "D": "Nominal data"
+      },
+      "correctAnswer": "C",
+      "explanation": "If data are provided over the time for a Single entity that is called time Series data."
+    },
+    {
+      "id": 5,
+      "question": "What is panel data?",
+      "options": {
+        "A": "A combination of time series and cross-sectional data",
+        "B": "Data collected only from financial institutions",
+        "C": "Data that only measures qualitative attributes",
+        "D": "Data provided for several entities in a single period"
+      },
+      "correctAnswer": "A",
+      "explanation": "We combine both time series and cross sectional data together. Then they are called panel data."
+    },
+    {
+      "id": 6,
+      "question": "What defines a 'balanced panel' data set?",
+      "options": {
+        "A": "The data only contains ratio variables.",
+        "B": "The periods of time are different for the cross sections.",
+        "C": "The same periods are provided for all the cross sections.",
+        "D": "The sample size is greater than 30."
+      },
+      "correctAnswer": "C",
+      "explanation": "If same periode are provided for all the cross sections that is a balanced panel data set."
+    },
+    {
+      "id": 7,
+      "question": "Which data classification uses assigned codes where the numerical difference of the codes is not analyzed?",
+      "options": {
+        "A": "Ordinal data",
+        "B": "Ratio data",
+        "C": "Interval data",
+        "D": "Nominal data"
+      },
+      "correctAnswer": "D",
+      "explanation": "Nominal is Coming from nome. Nome represent name. We can't measure numerically. Therefore codes are assign to identify nominal data. Difference of the codes is not analysed."
+    },
+    {
+      "id": 8,
+      "question": "Educational qualifications (e.g., O/L, A/L, Graduation) are an example of what type of data?",
+      "options": {
+        "A": "Nominal data",
+        "B": "Ordinal data",
+        "C": "Interval data",
+        "D": "Ratio data"
+      },
+      "correctAnswer": "B",
+      "explanation": "If we can order the data as 1,2,3,4,5... etc. they are called ordinal data... Ex:- Educational qualification OL AL Graduation PhD"
+    },
+    {
+      "id": 9,
+      "question": "What type of analytical techniques should be applied to categorical data (nominal and ordinal)?",
+      "options": {
+        "A": "Parametric techniques",
+        "B": "Non-parametric techniques",
+        "C": "Time series analysis",
+        "D": "Linear regression models"
+      },
+      "correctAnswer": "B",
+      "explanation": "Both nominal and ordinal data are categorical. Therefore we have to apply non-parametric techniques to analyse these data"
+    },
+    {
+      "id": 10,
+      "question": "Which data type is collected as a range and has no true zero (no real meaning of zero)?",
+      "options": {
+        "A": "Interval data",
+        "B": "Ratio data",
+        "C": "Ordinal data",
+        "D": "Nominal data"
+      },
+      "correctAnswer": "A",
+      "explanation": "Interval data Data collected as a range but zero can't be given an exact answer. Therefore no true zero"
+    },
+    {
+      "id": 11,
+      "question": "In management and social studies, Likert scale data is frequently used as what type of data?",
+      "options": {
+        "A": "Ratio data",
+        "B": "Nominal data",
+        "C": "Interval data",
+        "D": "Cross-sectional data"
+      },
+      "correctAnswer": "C",
+      "explanation": "In management and social studies likert scale data are used as interval data."
+    },
+    {
+      "id": 12,
+      "question": "Which data type collects numerical data where zero has a real, true meaning (e.g., income)?",
+      "options": {
+        "A": "Nominal data",
+        "B": "Interval data",
+        "C": "Ordinal data",
+        "D": "Ratio data"
+      },
+      "correctAnswer": "D",
+      "explanation": "Ratio data Collect data numerically and zero has a real meaning. This means that there is a true zero for the ratio data."
+    },
+    {
+      "id": 13,
+      "question": "What is a core assumption when using parametric techniques?",
+      "options": {
+        "A": "The population is normally distributed.",
+        "B": "The sample size is strictly under 30.",
+        "C": "The data must be qualitative.",
+        "D": "There is no true zero in the data."
+      },
+      "correctAnswer": "A",
+      "explanation": "In parametric techniques there is an assumption that population is normally distributed"
+    },
+    {
+      "id": 14,
+      "question": "Which of the following is considered a Non-Parametric technique?",
+      "options": {
+        "A": "One Sample t-test",
+        "B": "Two-way ANOVA",
+        "C": "Spearman's rank correlation",
+        "D": "Karl Pearson's correlation analysis"
+      },
+      "correctAnswer": "C",
+      "explanation": "Non - Parametric techniques... Spearman's rank correlation."
+    },
+    {
+      "id": 15,
+      "question": "In the traditional econometric methodology, what must be added to a mathematical model to turn it into an econometric model?",
+      "options": {
+        "A": "A gradient",
+        "B": "An error term",
+        "C": "A constant intercept",
+        "D": "A cross-section indicator"
+      },
+      "correctAnswer": "B",
+      "explanation": "When we add error term Cresidual, disturbance) in the mathematical model it will become econometric models."
+    },
+    {
+      "id": 16,
+      "question": "What does the error term in an econometric model represent?",
+      "options": {
+        "A": "The slope of the regression line",
+        "B": "The independent variables",
+        "C": "Omitted variables and wrong calculations",
+        "D": "The dependent variable's mean"
+      },
+      "correctAnswer": "C",
+      "explanation": "Error term represents omitted variables, wrong calculations etc."
+    },
+    {
+      "id": 17,
+      "question": "What term describes inferencing population parameters using sample statistics?",
+      "options": {
+        "A": "Correlation",
+        "B": "Estimation",
+        "C": "Causality",
+        "D": "Forecasting"
+      },
+      "correctAnswer": "B",
+      "explanation": "Inferencing in population parameters using sample statistics is called estimation."
+    },
+    {
+      "id": 18,
+      "question": "What types of letters are used to represent population parameters?",
+      "options": {
+        "A": "English letters",
+        "B": "Greek letters",
+        "C": "Roman numerals",
+        "D": "Arabic numerals"
+      },
+      "correctAnswer": "B",
+      "explanation": "Measures which are calculated to the population are called parameters. They are represented by Greek letters."
+    },
+    {
+      "id": 19,
+      "question": "What type of distribution table is typically applied when analyzing a large sample?",
+      "options": {
+        "A": "t-table",
+        "B": "z-table",
+        "C": "F-table",
+        "D": "Chi-square table"
+      },
+      "correctAnswer": "B",
+      "explanation": "If the size of the sample is 30 or more n≥30), that is a large Sample. z distribution is applied."
+    },
+    {
+      "id": 20,
+      "question": "According to the Law of Statistical Regularity, why can large samples accurately estimate population parameters?",
+      "options": {
+        "A": "They eliminate the need for standard deviation.",
+        "B": "They remove the effect of extraordinary items (outliers).",
+        "C": "They guarantee a positive correlation.",
+        "D": "They turn categorical data into quantitative data."
+      },
+      "correctAnswer": "B",
+      "explanation": "This law says that if we select large Samples Cn≥ 30) population parameters can be estimated correctly. This is because effect of extra ordinary items Coutliers) Can be removed."
+    },
+    {
+      "id": 21,
+      "question": "In a standard normal distribution, what does the mean value of the original data transform into (the z-score)?",
+      "options": {
+        "A": "1",
+        "B": "α",
+        "C": "0",
+        "D": "-1"
+      },
+      "correctAnswer": "C",
+      "explanation": "Always mean value of arginal data is transformed into \"o\" zscore"
+    },
+    {
+      "id": 22,
+      "question": "Which of the following is a characteristic of a normal distribution frequency curve?",
+      "options": {
+        "A": "It is asymmetrical.",
+        "B": "The mean, median, and mode are not equal.",
+        "C": "The tails touch the x-axis.",
+        "D": "It is symmetric and has a bell shape."
+      },
+      "correctAnswer": "D",
+      "explanation": "Frequency curve is Symmetric. It has a bell shape."
+    },
+    {
+      "id": 23,
+      "question": "Why do the two tails of a normal distribution frequency curve never touch the x-axis?",
+      "options": {
+        "A": "Because the sample size is too small.",
+        "B": "Because the function has infinite decimals (an asymptotic attribute).",
+        "C": "Because probability must always equal 0.",
+        "D": "Because of standard error."
+      },
+      "correctAnswer": "B",
+      "explanation": "Two tales of frequency curve are close to the axis but they don't touch the axis This is because the function is having infinite decimals... As the two tales don't touch axis, this attribute is called asymptotic attribute."
+    },
+    {
+      "id": 24,
+      "question": "In hypothesis testing, what is the region outside of the confidence area called?",
+      "options": {
+        "A": "Standard error region",
+        "B": "Margin of error",
+        "C": "Significance area",
+        "D": "Sampling distribution"
+      },
+      "correctAnswer": "C",
+      "explanation": "Outside of that area is called significance area."
+    },
+    {
+      "id": 25,
+      "question": "What is the critical value for a 95% confidence level in a two-tailed test using the z-table?",
+      "options": {
+        "A": "1.65",
+        "B": "1.96",
+        "C": "2.58",
+        "D": "1.00"
+      },
+      "correctAnswer": "B",
+      "explanation": "For 95% confidence, the critical value is 1.96."
+    },
+    {
+      "id": 26,
+      "question": "What is the critical value for a 99% confidence level in a two-tailed test using the z-table?",
+      "options": {
+        "A": "1.96",
+        "B": "1.65",
+        "C": "2.58",
+        "D": "3.14"
+      },
+      "correctAnswer": "C",
+      "explanation": "For 99% confidence, the critical value is 2.58."
+    },
+    {
+      "id": 27,
+      "question": "What is a distribution that consists entirely of sample statistics called?",
+      "options": {
+        "A": "Population distribution",
+        "B": "Parameter distribution",
+        "C": "Sampling distribution",
+        "D": "Standard normal distribution"
+      },
+      "correctAnswer": "C",
+      "explanation": "The distribution that consist of Sample statistics is called Sampling distribution."
+    },
+    {
+      "id": 28,
+      "question": "The standard deviation of a sampling distribution is known as what?",
+      "options": {
+        "A": "Margin of error",
+        "B": "Standard error",
+        "C": "Variance",
+        "D": "Critical point"
+      },
+      "correctAnswer": "B",
+      "explanation": "Standard deviation of Sampling distribution is called standard error."
+    },
+    {
+      "id": 29,
+      "question": "How is the margin of error calculated?",
+      "options": {
+        "A": "Standard deviation divided by sample size.",
+        "B": "The difference between population mean and sample mean.",
+        "C": "The critical value multiplied by the standard error.",
+        "D": "Standard error squared."
+      },
+      "correctAnswer": "C",
+      "explanation": "Multiply the critical value by standard_error to obtain margin of crror."
+    },
+    {
+      "id": 30,
+      "question": "What term describes the number of times we have a free selection, or the number of values which can deviate in calculated test statistics?",
+      "options": {
+        "A": "Significance level",
+        "B": "P-value",
+        "C": "Coefficient of correlation",
+        "D": "Degrees of freedom"
+      },
+      "correctAnswer": "D",
+      "explanation": "No of times that we have free selection is called degrees of freedom. In another word no of values which can deviate in the calculated test statistics."
+    },
+    {
+      "id": 31,
+      "question": "What is the formula to calculate the degrees of freedom for a single small sample?",
+      "options": {
+        "A": "n + 1",
+        "B": "n1 + n2 - 2",
+        "C": "n - 1",
+        "D": "n - 2"
+      },
+      "correctAnswer": "C",
+      "explanation": "If one Sample n-1"
+    },
+    {
+      "id": 32,
+      "question": "What type of estimation estimates a sample statistic as a population parameter without making any adjustments?",
+      "options": {
+        "A": "Point estimation",
+        "B": "Interval estimation",
+        "C": "Expected estimation",
+        "D": "Tail estimation"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sample statistic is estimated as population parameter without making any adjustments."
+    },
+    {
+      "id": 33,
+      "question": "In contrast to point estimation, interval estimation considers sample statistics alongside what other factors?",
+      "options": {
+        "A": "Categorical variables and nominal codes",
+        "B": "Only the standard deviation",
+        "C": "Critical values, standard error, and margin of error",
+        "D": "Median and mode calculations only"
+      },
+      "correctAnswer": "C",
+      "explanation": "We consider sample statistic critical values and confidence of significance. Standard error and margin of error for the interval of estimation.."
+    },
+    {
+      "id": 34,
+      "question": "In hypothesis testing, what represents the numerical value that is anticipated for the population parameter?",
+      "options": {
+        "A": "Sample estimate",
+        "B": "Expected estimate",
+        "C": "Margin of error",
+        "D": "Critical point"
+      },
+      "correctAnswer": "B",
+      "explanation": "The numerical value that is expected for the population parameter is called expected estimation."
+    },
+    {
+      "id": 35,
+      "question": "If a hypothesis has a single value and is defined using an equal sign (=), what is it called?",
+      "options": {
+        "A": "Composite hypothesis",
+        "B": "Alternative hypothesis",
+        "C": "Simple hypothesis",
+        "D": "Interval hypothesis"
+      },
+      "correctAnswer": "C",
+      "explanation": "If a hypothesis is having a Single value that is a Simple hypothesis Equal sign (=) is use to define Simple hypothesis."
+    },
+    {
+      "id": 36,
+      "question": "A hypothesis that features many values and uses inequality signs (<, >) is known as a:",
+      "options": {
+        "A": "Null hypothesis",
+        "B": "Simple hypothesis",
+        "C": "Zero hypothesis",
+        "D": "Composite hypothesis"
+      },
+      "correctAnswer": "D",
+      "explanation": "If a hypothesis is having many values that is Composite hypothesis. Inequality signs ( <, >, ) are used to define composite hypothesis."
+    },
+    {
+      "id": 37,
+      "question": "Which hypothesis assumes there is no difference between the expected estimate and the sample estimate, or that any difference is random?",
+      "options": {
+        "A": "Alternative hypothesis",
+        "B": "Null hypothesis",
+        "C": "Composite hypothesis",
+        "D": "Strong hypothesis"
+      },
+      "correctAnswer": "B",
+      "explanation": "Null hypothesis We assume that there is no difference between expected estimate and Sample estimate. Eventhough there is a difference that that random or by chance."
+    },
+    {
+      "id": 38,
+      "question": "Rejecting a null hypothesis when it is actually correct is referred to as what?",
+      "options": {
+        "A": "Type II error",
+        "B": "Standard error",
+        "C": "Type I error",
+        "D": "Margin of error"
+      },
+      "correctAnswer": "C",
+      "explanation": "When the null hypothesis is correct, if we reject it that is called type I error."
+    },
+    {
+      "id": 39,
+      "question": "Accepting an incorrect null hypothesis is known as what?",
+      "options": {
+        "A": "Type I error",
+        "B": "Alpha error",
+        "C": "Type II error",
+        "D": "Zero error"
+      },
+      "correctAnswer": "C",
+      "explanation": "When the null hypothesis is incorrect and if we accepted it that is called type II error."
+    },
+    {
+      "id": 40,
+      "question": "What Greek letter denotes the probability of making a Type I error?",
+      "options": {
+        "A": "β (Beta)",
+        "B": "σ (Sigma)",
+        "C": "μ (Mu)",
+        "D": "α (Alpha)"
+      },
+      "correctAnswer": "D",
+      "explanation": "The probability of type I error is denoted by alpha (2)"
+    },
+    {
+      "id": 41,
+      "question": "If you need to control both the right and left sides of an expected estimate, what kind of test should you apply?",
+      "options": {
+        "A": "One-tailed test",
+        "B": "Upper-tailed test",
+        "C": "Two-tailed test",
+        "D": "Lower-tailed test"
+      },
+      "correctAnswer": "C",
+      "explanation": "If we need to test both Sides of the expected estimates \"Two tailed test is applied."
+    },
+    {
+      "id": 42,
+      "question": "Testing a statement such as 'minimum weight is 50kg' necessitates which type of hypothesis test?",
+      "options": {
+        "A": "Two-tailed test",
+        "B": "Lower tail (left tail) test",
+        "C": "Upper tail (right tail) test",
+        "D": "Zero relationship test"
+      },
+      "correctAnswer": "B",
+      "explanation": "If we Control lower Side of the expected estimate, that is a lower tail test. Ex: Minimum weight is 50kg"
+    },
+    {
+      "id": 43,
+      "question": "If your calculated test statistic falls into the rejection region, what is your conclusion?",
+      "options": {
+        "A": "Evidence is insufficient to reject Ha.",
+        "B": "Ho is accepted.",
+        "C": "The sample must be larger than 30.",
+        "D": "Ho is rejected."
+      },
+      "correctAnswer": "D",
+      "explanation": "If test statistic is belongs to rejection region Ho is rejected."
+    },
+    {
+      "id": 44,
+      "question": "According to general computer software guidelines for P-values, a P-value ≤ 0.05 means the test is what?",
+      "options": {
+        "A": "Highly Significant",
+        "B": "Significant (Reject Ho)",
+        "C": "Marginally Significant",
+        "D": "Insignificant (Accept Ho)"
+      },
+      "correctAnswer": "B",
+      "explanation": "P≤0.05 Significant } Ho rejected"
+    },
+    {
+      "id": 45,
+      "question": "What does correlation analysis measure?",
+      "options": {
+        "A": "The mean difference between three samples.",
+        "B": "The standard error of a population.",
+        "C": "The relationship between two variables.",
+        "D": "The degrees of freedom in a dataset."
+      },
+      "correctAnswer": "C",
+      "explanation": "Relationship between the two variables is called correlation."
+    },
+    {
+      "id": 46,
+      "question": "When the value of one variable goes up and the value of another variable also goes up, what kind of relationship exists?",
+      "options": {
+        "A": "Negative relationship",
+        "B": "Zero relationship",
+        "C": "Asymptotic relationship",
+        "D": "Positive relationship"
+      },
+      "correctAnswer": "D",
+      "explanation": "If the same direction is followed by both variables, that is called positive relationship. This means that when the values of one variable goes up, value of another variable goes up."
+    },
+    {
+      "id": 47,
+      "question": "If the variables are following different directions (one goes up, the other goes down), what kind of relationship is it?",
+      "options": {
+        "A": "Positive relationship",
+        "B": "Zero relationship",
+        "C": "Negative relationship",
+        "D": "Perfect relationship"
+      },
+      "correctAnswer": "C",
+      "explanation": "If the variables are following different directions that is called negative relationship. This means that when the value of one variable goes up, the value of another variable Comes down."
+    },
+    {
+      "id": 48,
+      "question": "In a scatter plot, what is the most appropriate linear line constructed to represent all the plots called?",
+      "options": {
+        "A": "Line of best fit",
+        "B": "Outlier line",
+        "C": "Asymptotic axis",
+        "D": "Significance curve"
+      },
+      "correctAnswer": "A",
+      "explanation": "To represent all these plots the most appropriate linear line Can be constructed. That is called line of best fit."
+    },
+    {
+      "id": 49,
+      "question": "Karl Pearson's coefficient of correlation (r) always falls between which two values?",
+      "options": {
+        "A": "0 and 100",
+        "B": "0 and 1",
+        "C": "-1 and 1",
+        "D": "-2.58 and 2.58"
+      },
+      "correctAnswer": "C",
+      "explanation": "Karl pearson's coefficient of correlation. This is denoted by \"r\". Always the value will be between 1 and 1."
+    },
+    {
+      "id": 50,
+      "question": "Based on correlation guidelines, a coefficient of correlation (r) of 0.82 indicates what?",
+      "options": {
+        "A": "A perfect negative relationship",
+        "B": "A weak positive relationship",
+        "C": "No/zero relationship",
+        "D": "A strong positive relationship"
+      },
+      "correctAnswer": "D",
+      "explanation": "An r value ≥ 0.7 indicates a strong positive relationship."
+    }
+  ]
+}
